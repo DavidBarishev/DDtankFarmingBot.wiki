@@ -5,4 +5,4 @@ For every big version , i will provide an executable for windows.
 
 
 ## Development 
-- How to create a 'Farming Module'
+- How to create a ['Farming Module'](https://github.com/DavidBarishev/DDtankFarmingBot/wiki/How-to-create-a-'Farming-Module')

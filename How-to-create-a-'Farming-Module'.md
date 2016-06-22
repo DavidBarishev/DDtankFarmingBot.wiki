@@ -1,5 +1,26 @@
 Creating 'Farming Modules' is quite easy, but takes a lot of time based on how complex is the action.All the modules have a proper form that lets them operate right. 
 
+## How is this repository designed?
+The tree of the repository is the following:
+
+- Main Package
+  - __init__ 
+  - Main
+  - Util
+  - Logic
+  - Imging
+  - Globals
+  - Exceptions 
+  - Clicking
+  - Modules
+    - __init__  
+    - TreasureFarm
+    - TreasureMap
+    - WealthTree
+  - Images
+
+In the global package, there are modules that provide the framework for the 'Farming Modules', also it runs the modules.
+
 ## Files
 The module tree should look like this: 
 - ModuleName 

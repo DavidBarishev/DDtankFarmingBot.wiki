@@ -1,5 +1,5 @@
 First , download or clone the source files.  
-'git clone https://github.com/DavidBarishev/DDtankFarmingBot.git'
+`git clone https://github.com/DavidBarishev/DDtankFarmingBot.git`
 
 The project should work on all platforms , but it was tested on Windows.
 

@@ -3,6 +3,7 @@ DDtank Farming bot is a semi automated (Looking forward to automating it complet
 The goal of the github page , is to show how to develop 'Farming Modules' , then the creator will hopefully add a pull request where he added his module , and so on we will have a big variety of 'Farming Modules' 
 For every big version , i will provide an executable for windows.   
 
-
-## Development 
+## Pages
 - How to create a ['Farming Module'](https://github.com/DavidBarishev/DDtankFarmingBot/wiki/How-to-create-a-'Farming-Module')
+- [How to setup the project] (https://github.com/DavidBarishev/DDtankFarmingBot/wiki/How-to-setup-the-project)
+- [Todo list](https://github.com/DavidBarishev/DDtankFarmingBot/wiki/Detailed-TODO-list)

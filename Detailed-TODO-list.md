@@ -13,6 +13,7 @@ This is where i keep all the enhancements that are needed to add , feel free to 
 * Embed the game to the gui
 
 ### Modules
+* Rework which positions are static , and which are dynamic
 * Treasure Farm
   * Change walk to farm to be more dynamic and not based on spawn point
   * Change successful is available to not go out of the farm 

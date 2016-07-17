@@ -5,13 +5,13 @@ This is where i keep all the enhancements that are needed to add , feel free to 
 * ~~Add a better way to debug one module~~
 * Tidy the code
 * ~~Detect game screen automatically~~  
-* Write a configuration file of the settings (e.g. Globals , logging)
+* ~~Write a configuration file of the settings (e.g. Globals , logging)~~
 * ~~Add more logging profiles (Debug to file , Info to the screen)~~
 * Change Image detection to openCV
 * GUI in c# or python
 * Add battle support
 * Embed the game to the gui
-* Release the documentation to readthedocs
+* ~~Release the documentation to readthedocs~~
 
 ### Modules
 * Rework which positions are static , and which are dynamic

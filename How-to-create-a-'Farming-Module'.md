@@ -1,5 +1,7 @@
 Creating 'Farming Modules' is quite easy, but takes a lot of time based on how complex is the action.All the modules have a proper form that lets them operate right. 
 
+The documentation for the Framework modules can be found [here](http://ddtankfarmingbot.readthedocs.io/en/latest/index.html)
+
 ## How is this repository designed?
 The tree of the repository is the following:
 
